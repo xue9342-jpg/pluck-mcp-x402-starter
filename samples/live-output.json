@@ -1,0 +1,21 @@
+{
+  "target": "https://plucklive.com",
+  "url_markdown": {
+    "title": "Pluck | TikTok Shop Compliance Guard & 23 Ecommerce Agent APIs",
+    "wordCount": 10,
+    "latencyMs": 168,
+    "jsonLdTypes": [
+      "SoftwareApplication",
+      "Offer"
+    ],
+    "headings": [],
+    "markdown_preview": "Pluck | TikTok Shop Compliance Guard & 23 Ecommerce APIs"
+  },
+  "shopify_extract": {
+    "title": "Pluck | TikTok Shop Compliance Guard & 23 Ecommerce Agent APIs",
+    "brand": "Plucklive",
+    "priceUsd": 0,
+    "currency": "USD",
+    "sourceUrl": "https://plucklive.com/"
+  }
+}
